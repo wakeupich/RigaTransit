@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/wakeupich/RigaTransit/releases/latest/download/RigaTransit.apk",
+  "sha256": "47c75e94539ebbde3ad7862ba5b2d6b4e69e075a42540b4b3a7fd0e748e23582",
+  "minSdk": 23,
+  "releaseNotes": "Первый публичный релиз: оффлайн-расписание автобусов, троллейбусов и трамваев Риги, таймлайн рейсов, живая карта с радаром транспорта и стрелками направления, ночное автообновление расписаний и светлая/тёмная тема."
+}
