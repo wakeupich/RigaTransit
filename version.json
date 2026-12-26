@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.1.3",
+  "versionCode": 6,
+  "versionName": "1.1.4",
   "apkUrl": "https://github.com/wakeupich/RigaTransit/releases/latest/download/RigaTransit.apk",
-  "sha256": "1bf786c983e2ce1b7fab0d9702ba4ddcdf1849f6ca5f2774c668fd9ad469b6ae",
+  "sha256": "f0e6b8ddf112a7c16b2b9ff30cac9f4731da46b71f9b1aa718223313a6d238c6",
   "minSdk": 23,
-  "releaseNotes": "Адаптация интерфейса под увеличенный системный размер шрифта: прокрутка диалогов настроек и обновления, ровная колонка времени на маршруте рейса и в расписании без переноса цифр."
+  "releaseNotes": "Умная фильтрация коротких рейсов: на длинных маршрутах (напр. №36 до Vakarbuļļi) по умолчанию показываются только рейсы до конечной, а короткие попутные рейсы можно включить одной кнопкой с заметной подсветкой в рамке."
 }
