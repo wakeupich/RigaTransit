@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
+  "versionCode": 3,
+  "versionName": "1.1.1",
   "apkUrl": "https://github.com/wakeupich/RigaTransit/releases/latest/download/RigaTransit.apk",
-  "sha256": "43b1539a2a5b7be6b580f8dab6ffb16711199a5bcfbfaf4e23e2ff4f23a98bc5",
+  "sha256": "f967f0ad93f00b105e345d186f08508df75e1b8ea31f168dd47ea0dfafb6dfc5",
   "minSdk": 23,
-  "releaseNotes": "Ближайшие остановки по GPS с выбором направления (В центр / Из центра), онлайн-табло ближайшего транспорта на остановке (GPS + оффлайн-расписание) и встроенное автообновление приложения через GitHub."
+  "releaseNotes": "Исправлено автообновление расписаний: фоновая проверка каждые 12 ч (без сбоев Doze/HyperOS) + тихая допроверка при запуске приложения и отображение времени последней проверки на главном экране."
 }
