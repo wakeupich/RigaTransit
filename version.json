@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.1.2",
+  "versionCode": 5,
+  "versionName": "1.1.3",
   "apkUrl": "https://github.com/wakeupich/RigaTransit/releases/latest/download/RigaTransit.apk",
-  "sha256": "e46879cb13111ebb1912ca279155504ccc20195b0984a676c300d7a5149a6ddd",
+  "sha256": "1bf786c983e2ce1b7fab0d9702ba4ddcdf1849f6ca5f2774c668fd9ad469b6ae",
   "minSdk": 23,
-  "releaseNotes": "Компактная кнопка «Ближайшие остановки» на главном экране + автопроверка обновлений приложения при открытии из фона без задержки кэша."
+  "releaseNotes": "Адаптация интерфейса под увеличенный системный размер шрифта: прокрутка диалогов настроек и обновления, ровная колонка времени на маршруте рейса и в расписании без переноса цифр."
 }
